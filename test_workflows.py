@@ -13,7 +13,13 @@ def test_sample_workflows():
     print("🔍 Testing sample workflows...")
 
     samples = []
-    categories = ["Manual", "Webhook", "Schedule", "Http", "Code"]
+    categories = [
+        "Marketing_and_Sales",
+        "Productivity_and_Collaboration",
+        "Data_and_Development",
+        "E_Commerce_and_Finance",
+        "Utility_and_Core"
+    ]
 
     for category in categories:
         category_path = Path("workflows") / category

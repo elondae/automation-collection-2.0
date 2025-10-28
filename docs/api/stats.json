@@ -1,20 +1,19 @@
 {
-  "total_workflows": 4343,
-  "active_workflows": 434,
-  "inactive_workflows": 3908,
-  "total_nodes": 29528,
-  "unique_integrations": 268,
-  "categories": 16,
+  "total_workflows": 1976,
+  "active_workflows": 204,
+  "inactive_workflows": 1772,
+  "total_nodes": 29472,
+  "unique_integrations": 310,
+  "categories": 15,
   "triggers": {
-    "Complex": 1737,
-    "Manual": 998,
-    "Scheduled": 477,
-    "Webhook": 1129
+    "Complex": 626,
+    "Manual": 567,
+    "Scheduled": 237,
+    "Webhook": 546
   },
   "complexity": {
-    "high": 1520,
-    "low": 1172,
-    "medium": 1650
-  },
-  "last_updated": "2025-11-03T21:12:58.661616"
+    "high": 718,
+    "low": 454,
+    "medium": 804
+  }
 }
